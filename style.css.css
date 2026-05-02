@@ -1,0 +1,12 @@
+:root { --gold: #c5a059; --cream: #f4f1ea; --dark: #333; }
+body { margin: 0; font-family: 'Montserrat', sans-serif; background: var(--cream); color: var(--dark); overflow-x: hidden; }
+.font-accent { font-family: 'Great Vibes', cursive; color: var(--gold); font-size: 3rem; margin-bottom: 10px; }
+.full-screen { height: 100vh; background-color: #222; color: white; position: relative; }
+.flex-center { display: flex; align-items: center; justify-content: center; }
+.section { padding: 80px 20px; max-width: 800px; margin: auto; }
+.bg-white { background: white; max-width: 100% !important; }
+.btn-gold { background: var(--gold); color: white; border: none; padding: 12px 40px; border-radius: 30px; font-weight: bold; cursor: pointer; }
+.form-rsvp input, .form-rsvp select, .form-rsvp textarea { width: 100%; padding: 12px; margin-bottom: 15px; border-radius: 8px; border: 1px solid #ddd; font-family: inherit; }
+.rekening-card { background: var(--cream); padding: 20px; border-radius: 15px; border: 1px dashed var(--gold); margin: 10px auto; max-width: 300px; }
+#music-control { position: fixed; bottom: 20px; left: 20px; z-index: 99; background: var(--gold); color: white; border: none; border-radius: 50%; width: 45px; height: 45px; cursor: pointer; }
+.guest-name { font-size: 1.8rem; margin: 10px 0; color: var(--gold); }

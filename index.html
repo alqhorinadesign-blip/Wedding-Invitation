@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wedding of Aditya & Saras</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section id="cover" class="full-screen flex-center">
+        <div class="content text-center" data-aos="fade-up">
+            <p class="font-accent">The Wedding of</p>
+            <h1 id="couple-name-header"></h1>
+            <p class="mt-4">Kepada Yth Bapak/Ibu/Saudara/i:</p>
+            <h2 id="guest-name" class="guest-name">Nama Tamu</h2>
+            <button onclick="openInvitation()" class="btn-gold">Buka Undangan</button>
+        </div>
+    </section>
+
+    <main id="main-invitation" style="display:none;">
+        <audio id="bgm" loop><source src="" type="audio/mpeg"></audio>
+        <button id="music-control" onclick="toggleMusic()">🎵</button>
+
+        <section class="section text-center" data-aos="fade-up">
+            <h2 class="font-accent">Mempelai</h2>
+            <div class="couple-container">
+                <div class="mempelai">
+                    <h3 id="pria-full"></h3>
+                    <p id="ortu-pria"></p>
+                </div>
+                <div class="font-accent" style="font-size: 2rem;">&</div>
+                <div class="mempelai">
+                    <h3 id="wanita-full"></h3>
+                    <p id="ortu-wanita"></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-white text-center">
+            <h2 class="font-accent">Waktu & Lokasi</h2>
+            <p id="tgl-resepsi" class="bold"></p>
+            <div class="event-grid">
+                <div><h4>Akad</h4><p id="jam-akad"></p></div>
+                <div><h4>Resepsi</h4><p id="jam-resepsi"></p></div>
+            </div>
+            <p id="alamat"></p>
+            <iframe id="maps" src="" width="100%" height="300" style="border:0; border-radius: 15px;" loading="lazy"></iframe>
+        </section>
+
+        <section class="section container">
+            <h2 class="text-center font-accent">Konfirmasi Kehadiran</h2>
+            <form id="rsvp-form" class="form-rsvp">
+                <input type="text" id="rsvp-nama" placeholder="Nama Anda" required>
+                <select id="rsvp-hadir" required>
+                    <option value="">Konfirmasi Kehadiran</option>
+                    <option value="Hadir">Hadir</option>
+                    <option value="Tidak Hadir">Tidak Hadir</option>
+                </select>
+                <textarea id="rsvp-pesan" placeholder="Ucapan & Doa" rows="4"></textarea>
+                <button type="submit" id="btn-rsvp" class="btn-gold w-100">Kirim Konfirmasi</button>
+            </form>
+        </section>
+
+        <section class="section text-center bg-white">
+            <h2 class="font-accent">Kado Digital</h2>
+            <div id="rekening-container"></div>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
